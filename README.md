@@ -74,6 +74,7 @@
 - [Nuclei](https://nuclei.projectdiscovery.io/) — Fast vulnerability scanner with a huge community template library.
 - [Burp Suite Community](https://portswigger.net/burp/communitydownload) — The pentester's essential proxy and scanner.
 - [Nikto](https://cirt.net/Nikto2) — Web server scanner for misconfigurations common in vibe-coded deployments.
+- [Ordavra Lovable security check](https://ordavra.com/check) — Free check of a live Lovable app for exposed secret keys, public .env and .git files, and missing security headers.
 
 ### Dependency & Supply Chain
 
